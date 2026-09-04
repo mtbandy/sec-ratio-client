@@ -52,3 +52,6 @@ print("Audit Filing Accn:", data["audit_trail"]["filings"]["book_value"])
 * **Price:** $0.003 USDC / request
 * **PayTo Receiver:** `0xb32E6b14B706bC64ec7A67285973c4556e97A8e6`
 * **USDC Asset Address:** `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`
+
+**Disclaimer**
+This API provides automated calculations of public SEC XBRL filing data for computational and informational purposes only. It does not constitute investment, financial, tax, or legal advice.
