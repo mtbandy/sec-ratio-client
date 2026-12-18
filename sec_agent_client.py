@@ -3,6 +3,7 @@ import json
 import os
 import time
 import requests
+from urllib.parse import urlencode
 from eth_account import Account
 from eth_account.messages import encode_typed_data
 
@@ -14,7 +15,7 @@ class SECRatioClient:
         self.base_url = api_base_url.rstrip("/")
 
     def get_ratios(self, ticker: str, stock_price: float) -> dict:
-        url = f"{self.base_url}/ratios/{ticker}?price={stock_price}"
+        url = f"{self.base_url}/ratios?{urlencode({'ticker': ticker, 'price': stock_price})}"
         
         # 1. Initial Request
         res = requests.get(url)
